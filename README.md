@@ -4,10 +4,19 @@
 
 I enjoy investigating how computational systems work, questioning existing approaches, formulating hypotheses and building experimental prototypes to test them. My main interests are alternative AI architectures, reasoning, resource-efficient machine learning and low-level computing.
 
+## Featured project — [Linux Agent](https://github.com/denis-linux/linux-agent)
+
+**Learn once. Execute repeatedly.** A model-independent Linux automation research prototype exploring procedural learning through executable memory. The agent accumulates reusable Python tools, task instructions and observed error lessons instead of repeatedly solving the same tasks through inference. It supports configurable OpenAI-compatible HTTP endpoints for local models and external APIs.
+
+The current prototype demonstrates model-generated CPU temperature conversion code, independent fixture tests and subsequent reuse without inference. General-purpose tool synthesis and independent task verification remain research goals. This is external procedural learning, not weight fine-tuning.
+
+[Source code and installation guide](https://github.com/denis-linux/linux-agent)
+
 ## Research projects
 
 | Project | Research focus |
 | --- | --- |
+| [Linux Agent](https://github.com/denis-linux/linux-agent) | Procedural learning, tested executable memory and inference-free reuse of learned tools. |
 | [Neuroprocessor](https://github.com/denis-linux/neuroprocessor) | Specialized neural models, instruction execution and external semantic memory. |
 | [Cloner](https://github.com/denis-linux/neuroprocessor/blob/main/CLONER.md) | Learning engineering strategies from unconventional software design decisions (research proposal). |
 | [LNNR](https://github.com/denis-linux/neural-network-optimization-c/tree/main/LNNR) | Memory reuse and early termination of neural network computations. |
