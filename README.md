@@ -4,20 +4,33 @@
 
 I enjoy investigating how computational systems work, questioning existing approaches, formulating hypotheses and building experimental prototypes to test them. My main interests are alternative AI architectures, reasoning, resource-efficient machine learning and low-level computing.
 
-## Featured project — [Linux Agent](https://github.com/denis-linux/linux-agent)
+## Flagship research projects
 
-**Learn once. Execute repeatedly.** A model-independent Linux automation research prototype exploring procedural learning through executable memory. The agent accumulates reusable Python tools, task instructions and observed error lessons instead of repeatedly solving the same tasks through inference. It supports configurable OpenAI-compatible HTTP endpoints for local models and external APIs.
+### 1. [AI Coprocessor](https://github.com/denis-linux/ai-coprocessor)
 
-The current prototype demonstrates model-generated CPU temperature conversion code, independent fixture tests and subsequent reuse without inference. General-purpose tool synthesis and independent task verification remain research goals. This is external procedural learning, not weight fine-tuning.
+**Use expensive intelligence only where it is necessary.**
 
-[Source code and installation guide](https://github.com/denis-linux/linux-agent)
+A heterogeneous AI architecture exploring how specialized CPU-efficient models, algorithms and tools can offload work from large language models. The research focuses on fundamental intellectual operations, minimum sufficient compute, reasoning–generation decoupling, adaptive resource allocation and continual learning through specialized executors.
+
+Current work consists of architectural hypotheses, analytical reviews and experimental plans; controlled system-level validation remains a research goal.
+
+### 2. [Neuroprocessor](https://github.com/denis-linux/neuroprocessor)
+
+**Learn once. Execute repeatedly.**
+
+An experimental architecture that turns successful solutions into reusable executable skills rather than repeatedly solving the same task through neural inference. It combines model-independent reasoning, procedural memory, semantic retrieval and an experimental MCP-backed knowledge service.
+
+The initial Linux-based prototype demonstrates verified temperature conversion tool synthesis and subsequent reuse without inference. General-purpose skill synthesis, independent verification and universal routing remain research goals. This is external procedural learning, not weight fine-tuning.
+
+Together, these projects investigate two complementary ways to reduce AI computation: delegate operations to the cheapest sufficient executor and avoid rediscovering previously solved tasks.
 
 ## Research projects
 
 | Project | Research focus |
 | --- | --- |
-| [Linux Agent](https://github.com/denis-linux/linux-agent) | Procedural learning, tested executable memory and inference-free reuse of learned tools. |
-| [Neuroprocessor](https://github.com/denis-linux/neuroprocessor) | Specialized neural models, instruction execution and external semantic memory. |
+| [AI Coprocessor](https://github.com/denis-linux/ai-coprocessor) | Heterogeneous AI executors, fundamental intellectual operations and reasoning–generation decoupling. |
+| [Neuroprocessor](https://github.com/denis-linux/neuroprocessor) | Executable procedural memory, semantic retrieval and inference-free reuse of verified skills. |
+| [Linux Agent](https://github.com/denis-linux/linux-agent) | Initial Linux experimental platform for procedural learning and tested executable memory. |
 | [Cloner](https://github.com/denis-linux/neuroprocessor/blob/main/CLONER.md) | Learning engineering strategies from unconventional software design decisions (research proposal). |
 | [LNNR](https://github.com/denis-linux/neural-network-optimization-c/tree/main/LNNR) | Memory reuse and early termination of neural network computations. |
 | [Integer LLM](https://github.com/denis-linux/neural-network-optimization-c/tree/main/Integer_LLM_V1) | Experimental integer autoregressive model and CPU training. |
