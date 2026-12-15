@@ -10,6 +10,8 @@ My primary research direction is the architecture of general-purpose intelligenc
 
 **Use intelligence where it is necessary. Delegate everything that can be delegated reliably.**
 
+![AGI visual hierarchy: Lightweight AI, Assist AGI, Advisor AGI, verification and skill reuse](assets/agi-hierarchy.svg)
+
 ## Request hierarchy — minimum sufficient intelligence first
 
 ```mermaid
