@@ -268,3 +268,7 @@ C / C11 · Python · Bash · Linux kernel · x86-64 · SIMD / AVX2 · perf / ftr
 ## Research collaboration
 
 Interested in research engineering and R&D opportunities focused on efficient AI, alternative neural architectures, ML systems and experimental computing.
+
+## Repository backup
+
+[GitHub backup — installation and recovery instructions](GITHUB-BACKUP.md) · [Backup script](scripts/backup-github.sh)
