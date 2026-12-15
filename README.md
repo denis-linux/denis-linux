@@ -12,6 +12,50 @@ My primary research direction is the architecture of general-purpose intelligenc
 
 ![AGI visual hierarchy: Lightweight AI, Assist AGI, Advisor AGI, verification and skill reuse](assets/agi-hierarchy.svg)
 
+## Core architectural advantage — distributed parallel intelligence
+
+**RHIA is designed to parallelize intellectual work across independent machines, rather than requiring every cognitive operation to run inside one model on one computer.**
+
+- **Recursive task-level parallelism:** independent specialists and their own helpers can execute concurrently at every level of the hierarchy.
+- **Distributed deployment:** each cognitive unit can run as an independent service on a different physical machine, VM or container, with its own model, local attention and tools.
+- **Heterogeneous hardware:** route work to suitable CPU-only nodes, GPU nodes or other accelerators according to capability, memory, availability and cost.
+- **Horizontal scaling:** add workers or replicate busy specialists without requiring a larger monolithic model.
+- **Minimum sufficient computation:** invoke only the models and tools required for the task; reuse verified executable skills instead of repeating inference.
+- **Structured coordination:** exchange task descriptions, dependencies, constraints, evidence and results rather than requiring shared model weights or transferring every intermediate token.
+
+```mermaid
+flowchart TD
+    U[Client request] --> C[Coordinator / task DAG]
+    subgraph N1[Machine 1 - CPU]
+        R[Research specialist]
+        R --> R1[Local search and tools]
+    end
+    subgraph N2[Machine 2 - CPU or GPU]
+        A[Architecture specialist]
+    end
+    subgraph N3[Machine 3 - GPU]
+        E[Engineering specialist]
+    end
+    subgraph N4[Machine 4 - CPU]
+        H[Independent helper]
+        V[Verifier]
+    end
+    C --> R
+    C --> A
+    C --> E
+    A --> H
+    R --> J[Result integration]
+    H --> A
+    A --> J
+    E --> J
+    J --> V
+    V --> O[Verified response]
+```
+
+This is task and workflow parallelism, distinct from tensor or pipeline parallelism inside a neural network. Independent branches can run simultaneously; dependent operations must wait for prerequisites. A dependency-aware scheduler, worker discovery, authenticated task transport, bounded retries, checkpoints and versioned memory are proposed implementation mechanisms. Deployment may start on a single computer and expand to a network of heterogeneous machines.
+
+The central research question is whether distributing specialized intelligence improves useful work per unit of computation on resource-constrained hardware. Compare single-node and multi-node execution at matched quality using end-to-end latency, throughput, speedup, CPU/GPU time, memory, energy, network overhead and failure recovery. Speedup is limited by sequential dependencies, coordination overhead and load imbalance. Distributed RHIA is a proposed architecture, not yet a demonstrated system-level performance result.
+
 ## Request hierarchy — minimum sufficient intelligence first
 
 ```mermaid
@@ -141,6 +185,7 @@ AGI is my flagship research project exploring an alternative to relying on one u
 
 Scaling model size is one way to increase AI capabilities. Another research direction is to improve the organization of intelligence itself: deciding what deserves attention, which executor is sufficient, what can be reused and what genuinely requires new reasoning.
 
+- **Distributed parallelism:** execute independent cognitive tasks and recursive helpers concurrently across heterogeneous machines.
 - **Computational efficiency:** avoid expensive inference for tasks that can be solved by smaller models, verified skills or deterministic programs.
 - **Specialization:** combine complementary capabilities in research, mathematics, programming, planning and verification rather than requiring one model to excel at everything.
 - **Reliability:** separate solution generation from verification, retain evidence and make delegation traceable.
@@ -178,7 +223,7 @@ AI Coprocessor and Neuroprocessor investigate two complementary mechanisms that 
 
 | Project | Research focus |
 | --- | --- |
-| [AGI](https://github.com/denis-linux/AGI) | Flagship research: recursive specialization, delegation, attention and verification. |
+| [AGI](https://github.com/denis-linux/AGI) | Flagship research: distributed parallel intelligence, recursive specialization, delegation, attention and verification. |
 | [AI Coprocessor](https://github.com/denis-linux/ai-coprocessor) | Heterogeneous AI executors, fundamental intellectual operations and reasoning–generation decoupling. |
 | [Neuroprocessor](https://github.com/denis-linux/neuroprocessor) | Executable procedural memory, semantic retrieval and inference-free reuse of verified skills. |
 | [Linux Agent](https://github.com/denis-linux/linux-agent) | Initial Linux experimental platform for procedural learning and tested executable memory. |
