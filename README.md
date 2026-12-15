@@ -1,12 +1,58 @@
 # Denis Konovalov
 
-**Independent AI Research Engineer | Efficient AI & Neural Architectures | Linux / C**
+**Independent AI Research Engineer | AGI Architectures & Efficient Intelligence | Linux / C**
 
-I enjoy investigating how computational systems work, questioning existing approaches, formulating hypotheses and building experimental prototypes to test them. My main interests are alternative AI architectures, reasoning, resource-efficient machine learning and low-level computing.
+My primary research direction is the architecture of general-purpose intelligence: how to organize reasoning, knowledge, specialized models and executable tools into a system that solves complex problems without wasting computational resources.
 
-## Flagship research projects
+## Main research project — [AGI](https://github.com/denis-linux/AGI)
 
-### 1. [AI Coprocessor](https://github.com/denis-linux/ai-coprocessor)
+### Recursive Heterogeneous Intelligence Architecture (RHIA)
+
+**Use intelligence where it is necessary. Delegate everything that can be delegated reliably.**
+
+```mermaid
+flowchart TD
+    U["Human goal"] --> D["Dispatcher"]
+    D -->|Known task| T["Verified skill / tool"]
+    D -->|Specialized task| S["Specialist unit"]
+    D -->|Complex or unknown| R["Strategist / Researcher / Architect"]
+    R --> S
+    S --> A["Local attention + specialized AI assistants + tools"]
+    A --> S
+    S --> V["Verification"]
+    T --> V
+    V -->|Accepted| O["Response Generator / direct result"]
+    V -->|Correction within budget| D
+    V -->|Reusable experience| M["Memory and skills"]
+    M -.-> D
+    classDef core fill:#174d78,color:#fff,stroke:#174d78
+    classDef tool fill:#17654d,color:#fff,stroke:#17654d
+    class D,R,S core
+    class T,A,M tool
+```
+
+AGI is my flagship research project exploring an alternative to relying on one universal model for every intellectual operation. Each specialized unit has its own focus, capabilities, assistants and tools. Delegation is recursive: an assistant may itself be an intelligence system, and it may be as powerful as or more powerful than its coordinator.
+
+### Why this research matters
+
+Scaling model size is one way to increase AI capabilities. Another research direction is to improve the organization of intelligence itself: deciding what deserves attention, which executor is sufficient, what can be reused and what genuinely requires new reasoning.
+
+- **Computational efficiency:** avoid expensive inference for tasks that can be solved by smaller models, verified skills or deterministic programs.
+- **Specialization:** combine complementary capabilities in research, mathematics, programming, planning and verification rather than requiring one model to excel at everything.
+- **Reliability:** separate solution generation from verification, retain evidence and make delegation traceable.
+- **Continual improvement:** turn validated recurring procedures into reusable executable skills.
+- **Scientific discovery:** free strong reasoning models from routine operations so they can focus on unfamiliar problems, relationships, concepts and testable hypotheses.
+- **Accessibility:** investigate whether heterogeneous execution can make advanced AI systems more practical on limited computing resources.
+
+The architecture includes a mandatory local attention controller for each cognitive unit, significance assessment before optimization, and a dedicated response generator that separates reasoning from verbalization. The objective is to improve useful intelligence per unit of computation, not merely increase the number of agents.
+
+**Research status:** architectural proposal and experimental roadmap, not a demonstrated AGI. System-level efficiency, reliability and scientific novelty remain to be established through controlled benchmarks and ablation studies.
+
+[Explore the AGI architecture, diagrams and research documentation](https://github.com/denis-linux/AGI).
+
+## Supporting flagship research projects
+
+### [AI Coprocessor](https://github.com/denis-linux/ai-coprocessor)
 
 **Use expensive intelligence only where it is necessary.**
 
@@ -14,7 +60,7 @@ A heterogeneous AI architecture exploring how specialized CPU-efficient models, 
 
 Current work consists of architectural hypotheses, analytical reviews and experimental plans; controlled system-level validation remains a research goal.
 
-### 2. [Neuroprocessor](https://github.com/denis-linux/neuroprocessor)
+### [Neuroprocessor](https://github.com/denis-linux/neuroprocessor)
 
 **Learn once. Execute repeatedly.**
 
@@ -22,12 +68,13 @@ An experimental architecture that turns successful solutions into reusable execu
 
 The initial Linux-based prototype demonstrates verified temperature conversion tool synthesis and subsequent reuse without inference. General-purpose skill synthesis, independent verification and universal routing remain research goals. This is external procedural learning, not weight fine-tuning.
 
-Together, these projects investigate two complementary ways to reduce AI computation: delegate operations to the cheapest sufficient executor and avoid rediscovering previously solved tasks.
+AI Coprocessor and Neuroprocessor investigate two complementary mechanisms that support the broader AGI architecture: minimum sufficient execution and reuse of previously verified solutions.
 
 ## Research projects
 
 | Project | Research focus |
 | --- | --- |
+| [AGI](https://github.com/denis-linux/AGI) | Flagship research: recursive specialization, delegation, attention and verification. |
 | [AI Coprocessor](https://github.com/denis-linux/ai-coprocessor) | Heterogeneous AI executors, fundamental intellectual operations and reasoning–generation decoupling. |
 | [Neuroprocessor](https://github.com/denis-linux/neuroprocessor) | Executable procedural memory, semantic retrieval and inference-free reuse of verified skills. |
 | [Linux Agent](https://github.com/denis-linux/linux-agent) | Initial Linux experimental platform for procedural learning and tested executable memory. |
