@@ -6,10 +6,46 @@ I explore how AI systems can learn reusable skills, work with limited computing 
 
 [Research map](RESEARCH-MAP.md) · [Architecture details](ARCHITECTURE-OVERVIEW.md) · [Experiments](https://github.com/denis-linux/research)
 
+## ASI — Artificial Superintelligence
+
+**New research direction: developing the mechanisms that improve intelligence itself.**
+
+The goal is to investigate how AI systems can acquire new skills, transfer experience between domains, discover better algorithms and improve their efficiency through independently evaluated experiments. [Explore the ASI research program](https://github.com/denis-linux/AGI/blob/main/ASI-RESEARCH.md).
+
+```mermaid
+flowchart TD
+    G["Goal and measurable plan"] --> B["Existing AI / AGI research foundation"]
+    B --> D["Identify capability deficit"]
+    D --> R["Find existing solutions and experience"]
+    R --> A["Algorithms and candidate improvements"]
+    A --> V["Independent tests"]
+    V -->|Validated| S["Reusable skills and evidence"]
+    S --> B
+    V -->|Not validated| D
+    V -->|Limit reached| H["Checkpoint / stop"]
+    classDef core fill:#174d78,color:#fff,stroke:#174d78
+    classDef research fill:#554184,color:#fff,stroke:#554184
+    classDef evidence fill:#17654d,color:#fff,stroke:#17654d
+    class G,B core
+    class D,R,A research
+    class V,S evidence
+```
+
+| Research area | Existing foundation |
+| :--- | :--- |
+| Recursive improvement | [RASI](https://github.com/denis-linux/methodology/blob/main/recursive-ai-self-improvement.md) · [IRI / GPE](https://github.com/denis-linux/methodology/blob/main/infinite-recursive-improvement.md) |
+| Discovering better algorithms | [Algorithm Factory](https://github.com/denis-linux/algorithm-factory) · [Scientific Novelty Search](https://github.com/denis-linux/methodology/blob/main/scientific-novelty-methodology.md) |
+| Learning and transfer | [Experience-First Intelligence](https://github.com/denis-linux/methodology/blob/main/experience-first-intelligence.md) · [AID](https://github.com/denis-linux/AGI/blob/main/ALGORITHMIC-INTELLIGENCE-TRAINING.md) |
+| Prediction and efficient reasoning | [Simulation](https://github.com/denis-linux/AGI/blob/main/SIMULATION-PROJECT.md) · [IFA](https://github.com/denis-linux/AGI/blob/main/INTELLIGENCE-FIRST-ARCHITECTURE.md) |
+| Goal-directed execution | [GPS / GEM](https://github.com/denis-linux/methodology/blob/main/goal-to-execution-methodology.md) · [HDI](https://github.com/denis-linux/AGI/blob/main/HETEROGENEOUS-DISTRIBUTED-INTELLIGENCE.md) |
+
+**Status:** long-term research program; neither AGI nor ASI has been demonstrated. Improvement requires independent tests, fixed constraints, human oversight and rollback. [Full methodology and capability map](https://github.com/denis-linux/AGI/blob/main/ASI-RESEARCH.md).
+
 ## Research projects
 
 | Project | What it does | Status |
 | :--- | :--- | :--- |
+| [**ASI Research**](https://github.com/denis-linux/AGI/blob/main/ASI-RESEARCH.md) | Investigates measurable improvement of intelligence itself. | Research direction |
 | [**AGI**](https://github.com/denis-linux/AGI) | Explores how reasoning, memory, learning and tools can work together. | Research proposal |
 | [**AI for Slow PC**](https://github.com/denis-linux/ai-for-slow-pc) | Runs open-weight language models on older computers. | Scripts · preliminary tests |
 | [**Neuroprocessor**](https://github.com/denis-linux/neuroprocessor) | Explores turning solved tasks into reusable software skills. | Initial prototype |
