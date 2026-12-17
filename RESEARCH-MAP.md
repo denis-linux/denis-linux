@@ -8,6 +8,7 @@ I study how computers can solve problems more efficiently and how AI can acquire
 
 | I want to understand… | Start here |
 | :--- | :--- |
+| How intelligence itself can be improved | [ASI research program](https://github.com/denis-linux/AGI/blob/main/ASI-RESEARCH.md) · [Recursive improvement](https://github.com/denis-linux/methodology/blob/main/infinite-recursive-improvement.md) |
 | How a general-purpose AI could be organized | [AGI architecture](https://github.com/denis-linux/AGI) · [Visual overview](ARCHITECTURE-OVERVIEW.md) |
 | How to run AI on modest hardware | [AI for Slow PC](https://github.com/denis-linux/ai-for-slow-pc) |
 | How AI can reuse learned skills | [Neuroprocessor](https://github.com/denis-linux/neuroprocessor) · [Learning from Feedback](https://github.com/denis-linux/ai-learning-from-feedback) |
@@ -25,6 +26,7 @@ I study how computers can solve problems more efficiently and how AI can acquire
 | AI for Slow PC | Installation scripts and reported preliminary inference measurements |
 | Neural Network Optimization in C | Experimental implementations and reported task-specific tests |
 | Neuroprocessor / Linux Agent | Initial executable-skill experiments |
+| ASI research | Methodology and capability map; no demonstrated superintelligence |
 | AGI / AI Coprocessor / Simulation | Architectural proposals and experimental plans |
 | Physical Atari | Existing upstream code; local reproduction and original contribution pending |
 | Algorithm Factory / Methodology | Collections of procedures and hypotheses; validation varies by record |
