@@ -1,5 +1,8 @@
 # Denis Konovalov
 
+## Start here — research map
+**I investigate how AI agents can learn from experience and solve tasks efficiently with limited computing resources.** [Research map](RESEARCH-MAP.md) explains the projects, evidence and next experiments in plain language. [AGI](https://github.com/denis-linux/AGI) is an architectural proposal; [ai-for-slow-pc](https://github.com/denis-linux/ai-for-slow-pc) contains inference scripts and preliminary results. [Real-time learning research track](https://github.com/denis-linux/AGI/blob/main/KEEN-RESEARCH-ALIGNMENT.md) starts from an attributed upstream Physical Atari fork; reproduction pending. No claim of achieved AGI.
+
 **Independent AI Research Engineer | AGI Architectures & Efficient Intelligence | Linux / C**
 
 My primary research direction is the architecture of general-purpose intelligence: how to organize reasoning, knowledge, specialized models and executable tools into a system that solves complex problems without wasting computational resources.
