@@ -23,6 +23,122 @@ I explore how AI systems can learn reusable skills, work with limited computing 
 
 The idea is to use the simplest reliable tool for each task, reserve stronger models for unfamiliar problems, and reuse verified skills. The complete architecture and its proposed distributed execution model are described in [Architecture details](ARCHITECTURE-OVERVIEW.md). System-level benefits remain to be demonstrated.
 
+## Intelligence hierarchy — choose the smallest sufficient model
+
+```mermaid
+flowchart TD
+    U["Client prompt"] --> L["Tier 1 — lightweight model<br/>Recognize intent and known capabilities"]
+    L --> K{"Can solve reliably?"}
+    K -->|Yes| T["Direct answer / verified instruction / Python skill"]
+    K -->|No or uncertain| A["Tier 2 — Assist AGI<br/>General problem solving"]
+    A --> AH["Small specialist LLMs"]
+    A --> AS["Semantic search and memory"]
+    A --> AT["Programs and ordinary tools"]
+    AH --> J["Assist integrates results"]
+    AS --> J
+    AT --> J
+    J --> C{"Can Assist complete and verify?"}
+    C -->|Yes| V["Validate result"]
+    C -->|No or uncertain| D["Tier 3 — Advisor AGI<br/>Maximum-capability strategic model"]
+    D --> DH["Powerful specialist LLMs<br/>Research, architecture, mathematics, engineering"]
+    D --> DT["Full authorized tool and skill catalog"]
+    DH --> I["Advisor integrates and verifies guidance"]
+    DT --> I
+    I -->|Guidance or completed result| A
+    T --> V
+    V -->|Accepted| O["Response Generator / direct output"]
+    V -->|Failed: escalate within budget| E["Escalation controller"]
+    E -->|From tier 1| A
+    E -->|From tier 2| D
+    E -->|Tier 3 exhausted| P["Partial result / clarification"]
+    O --> U2["Client receives result"]
+    P --> U2
+    classDef light fill:#17654d,color:#fff,stroke:#17654d
+    classDef assist fill:#554184,color:#fff,stroke:#554184
+    classDef advisor fill:#174d78,color:#fff,stroke:#174d78
+    class L,T light
+    class A,AH,AS,AT,J assist
+    class D,DH,DT,I advisor
+```
+
+## Distributed intelligence — independent machines working in parallel
+
+```mermaid
+flowchart TD
+    U[Client request] --> C[Coordinator / task DAG]
+    subgraph N1[Machine 1 - CPU]
+        R[Research specialist]
+        R --> R1[Local search and tools]
+    end
+    subgraph N2[Machine 2 - CPU or GPU]
+        A[Architecture specialist]
+    end
+    subgraph N3[Machine 3 - GPU]
+        E[Engineering specialist]
+    end
+    subgraph N4[Machine 4 - CPU]
+        H[Independent helper]
+        V[Verifier]
+    end
+    C --> R
+    C --> A
+    C --> E
+    A --> H
+    R --> J[Result integration]
+    H --> A
+    A --> J
+    E --> J
+    J --> V
+    V --> O[Verified response]
+```
+
+## Strategic intelligence — recursive delegation
+
+```mermaid
+flowchart TD
+    U["Human: goals and constraints"] --> G
+    subgraph ROOT["AGI — strategic core"]
+        direction TB
+        F["Local attention controller"] --> G["Large, highly capable LLM<br/>Specialized in strategy and decision-making"]
+        G --> D["Task delegation and coordination"]
+    end
+    D --> R
+    D --> A
+    D --> P
+    subgraph RESEARCH["Research unit"]
+        direction TB
+        R["Researcher AI + local attention"]
+        R --> R1["Hypothesis AI"]
+        R --> R2["Scientific reviewer AI"]
+        R --> RT["Search, databases, experiments"]
+    end
+    subgraph ARCH["Architecture unit"]
+        direction TB
+        A["Architect AI + local attention"]
+        A --> A1["Decomposition AI"]
+        A --> A2["Interface design AI"]
+        A --> AT["DAG, schemas, simulators"]
+    end
+    subgraph ENG["Engineering unit"]
+        direction TB
+        P["Programmer AI + local attention"]
+        P --> P1["Debugger AI"]
+        P --> P2["Optimizer AI"]
+        P --> PT["Compiler, profiler, tests"]
+    end
+    R1 --> RH["Further AI helpers / tools"]
+    A1 --> AH["Further AI helpers / tools"]
+    P1 --> PH["Further AI helpers / tools"]
+    classDef root fill:#174d78,color:#fff,stroke:#174d78
+    classDef specialist fill:#17654d,color:#fff,stroke:#17654d
+    classDef helper fill:#554184,color:#fff,stroke:#554184
+    class G,F,D root
+    class R,A,P specialist
+    class R1,R2,A1,A2,P1,P2 helper
+```
+
+These diagrams describe the proposed architecture, not a measured system-level result. See [Architecture details](ARCHITECTURE-OVERVIEW.md) for the full technical explanation.
+
 ## Selected preliminary results
 
 | Experiment | Reported result |
