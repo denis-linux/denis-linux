@@ -1,21 +1,42 @@
-# Research map — start here
-## What is this research about?
-Can agents learn useful skills from experience, choose reliable tools, and solve tasks efficiently on limited hardware? This independent research collection includes proposals, source code and preliminary measurements; it is not a demonstrated AGI.
-| Area | Start here | Status |
-|---|---|---|
-| Main architecture | [AGI](https://github.com/denis-linux/AGI) | Research specifications |
-| Real-time reinforcement learning | [Physical Atari fork](https://github.com/denis-linux/physical-atari-rlc), [research alignment](https://github.com/denis-linux/AGI/blob/main/KEEN-RESEARCH-ALIGNMENT.md) | Upstream fork; reproduction pending |
-| Efficient inference | [ai-for-slow-pc](https://github.com/denis-linux/ai-for-slow-pc) | Scripts and reported preliminary measurements |
-| Experiments and evidence | [research](https://github.com/denis-linux/research) | Mixed research records; see each study |
-| Learning from feedback | [ai-learning-from-feedback](https://github.com/denis-linux/ai-learning-from-feedback) | External experience and skill proposals |
-| Reusable algorithms | [algorithm-factory](https://github.com/denis-linux/algorithm-factory) | Library, validation status per record |
-| Practical application | [Life Application Hub](https://github.com/denis-linux/algorithm-factory/tree/main/life-application-hub) | Proposed examples and training seeds |
-| Research methods | [methodology](https://github.com/denis-linux/methodology) | Method library; validation varies |
-| System architecture | [architecture](https://github.com/denis-linux/architecture) | Specifications |
-| Simulation | [Simulation](https://github.com/denis-linux/AGI/blob/main/SIMULATION-PROJECT.md) | Proposed project |
-## Reading path
-New reader: main question → one architecture diagram → one experiment → reproducibility instructions → limitations. Engineer: code and tests. Researcher: hypotheses, baselines, evidence and prior art. Do not treat all repositories as equivalent achievements.
-## Documentation standard
-Each README begins with problem, simple explanation, status, quick start or next experiment, results and limitations, links to detailed docs. Use one canonical source per idea; link instead of duplicating. Label concept / prototype / preliminary measurement / reproduced result; identify upstream and own contribution. Avoid jargon at the first level. Preserve history and existing links; archive only after user review. Never expose private repositories or confidential data.
-## Current next step
-Reproduce a Physical Atari simulation baseline and test real-time delay effects. No result or affiliation with Keen claimed.
+# Research map
+
+[Back to Denis Konovalov's profile](README.md)
+
+I study how computers can solve problems more efficiently and how AI can acquire and reuse skills. This page is a guide to the public projects, not an instruction manual for AI agents.
+
+## Explore by interest
+
+| I want to understand… | Start here |
+| :--- | :--- |
+| How a general-purpose AI could be organized | [AGI architecture](https://github.com/denis-linux/AGI) · [Visual overview](ARCHITECTURE-OVERVIEW.md) |
+| How to run AI on modest hardware | [AI for Slow PC](https://github.com/denis-linux/ai-for-slow-pc) |
+| How AI can reuse learned skills | [Neuroprocessor](https://github.com/denis-linux/neuroprocessor) · [Learning from Feedback](https://github.com/denis-linux/ai-learning-from-feedback) |
+| How to reduce neural network computations | [Neural Network Optimization in C](https://github.com/denis-linux/neural-network-optimization-c) · [AI Coprocessor](https://github.com/denis-linux/ai-coprocessor) |
+| How an agent learns by interacting with its environment | [Real-time learning research plan](https://github.com/denis-linux/AGI/blob/main/KEEN-RESEARCH-ALIGNMENT.md) · [Physical Atari upstream fork](https://github.com/denis-linux/physical-atari-rlc) |
+| How new ideas become experiments | [Research](https://github.com/denis-linux/research) · [Scientific Novelty Search](https://github.com/denis-linux/ai-scientific-novelty-search) |
+| How to reuse algorithms in other domains | [Algorithm Factory](https://github.com/denis-linux/algorithm-factory) · [Life Application Hub](https://github.com/denis-linux/algorithm-factory/tree/main/life-application-hub) |
+| How to find useful applications of research | [Practical Idea Generator](https://github.com/denis-linux/practical-idea-generator) |
+| How to plan and conduct research | [Methodology](https://github.com/denis-linux/methodology) |
+
+## What has been built?
+
+| Project | Current evidence |
+| :--- | :--- |
+| AI for Slow PC | Installation scripts and reported preliminary inference measurements |
+| Neural Network Optimization in C | Experimental implementations and reported task-specific tests |
+| Neuroprocessor / Linux Agent | Initial executable-skill experiments |
+| AGI / AI Coprocessor / Simulation | Architectural proposals and experimental plans |
+| Physical Atari | Existing upstream code; local reproduction and original contribution pending |
+| Algorithm Factory / Methodology | Collections of procedures and hypotheses; validation varies by record |
+
+## Current research question
+
+Can an agent acquire a new skill from experience, transfer it to an unfamiliar task, and do so with less computation?
+
+The immediate direction is to reproduce a baseline, test one learning or prediction mechanism, and publish the measurements and limitations. See the [research roadmap](https://github.com/denis-linux/AGI/blob/main/MEASURABLE-AGI-ROADMAP.md).
+
+This is independent research. The architecture is not a demonstrated AGI, and an upstream fork does not establish an original contribution.
+
+---
+
+[Back to profile](README.md) · [Detailed architecture and project portfolio](ARCHITECTURE-OVERVIEW.md)
