@@ -1,5 +1,10 @@
 # Research map
 
+## Research continuation — RCP/1
+
+Denis's preferred research starting point: find an existing work, preferably a neglected research direction, retrieve its subsequent studies, recover the latest evidenced frontier, and use AI to propose the next independently testable step. [Method](https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md) · [Algorithm](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0018.json). This is a proposed workflow, not a validated discovery engine.
+
+
 [Back to Denis Konovalov's profile](README.md)
 
 I study how computers can solve problems more efficiently and how AI can acquire and reuse skills. This page is a guide to the public projects, not an instruction manual for AI agents.
